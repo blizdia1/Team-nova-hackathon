@@ -1,0 +1,59 @@
+#talk-widget {
+    display: flex;
+    flex-direction: column;
+    height: 300px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+  }
+  
+  .messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 8px;
+  }
+  
+  .msg {
+    margin: 6px 0;
+    padding: 4px 6px;
+    background: #f8f9fa;
+    border-radius: 6px;
+  }
+  
+  .msg strong {
+    color: #0056b3;
+  }
+  
+  .input-bar {
+    display: flex;
+    padding: 6px;
+    border-top: 1px solid #ccc;
+  }
+  
+  #msgInput {
+    flex: 1;
+    padding: 6px;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+  }
+  
+  button {
+    margin-left: 6px;
+    padding: 6px 10px;
+    border: none;
+    background: #0073e6;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background: #005bb5;
+  }
+  
+  .reactions button {
+    margin-left: 3px;
+    font-size: 14px;
+    background: transparent;
+    color: black;
+  }
+  
